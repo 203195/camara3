@@ -129,6 +129,18 @@ const EQUIPO = [
 const TEMPORADAS = {
   "OTOÑO ’26": [
     {
+      nombre: "Ana Nickole Cisneros Herrera",
+      carrera: "Ingeniería en Sistemas Computacionales",
+      origen: "Huajuapan, Oaxaca",
+      foto: "img/integrante-ana.webp",
+      resumen:
+        "Ana es una estudiante de Ingeniería en Sistemas Computacionales de 20 años radicada en Puebla; vivió la mayor parte de su niñez en Huajuapan, Oaxaca.",
+      bio: [
+        "De mente alternativa, disfruta conectar con las personas, escucha música de todo tipo, el cine de autor y los momentos compartidos en torno al arte, el billar o aunque sea una taza de chocolate caliente.",
+        "Fun fact: No es ni de acá ni de allá.",
+      ],
+    },
+    {
       nombre: "Arturo",
       carrera: "Diseño Gráfico",
       origen: "Hermosillo, Sonora",
@@ -136,6 +148,19 @@ const TEMPORADAS = {
       resumen:
         "Nacido en Hermosillo, Sonora, estudia Diseño Gráfico en la Universidad Iberoamericana Puebla. Le interesan el cine experimental y el surrealista, con exponentes como David Lynch, y busca romper las barreras del cine a través de temas impactantes alrededor del país.",
       bio: [],
+    },
+    {
+      nombre: "Carlos Andrés Hernández Díaz",
+      carrera: "Ingeniería en Sistemas Computacionales",
+      origen: "Tabasco",
+      foto: "",
+      resumen:
+        "Carlos es un estudiante de Sistemas Computacionales, viene de Tabasco y vino a Puebla a estudiar. Claramente es fan de las computadoras, específicamente de la programación; es alguien que, si bien no es muy creativo, le gusta consumir los frutos de la creatividad de otros, especialmente las películas.",
+      bio: [
+        "Le gusta bastante el arte en general, lo cual engloba muchas cosas que disfruta hacer, como escuchar música o jugar videojuegos (porque él los considera otro medio para crear arte). Es un buen estudiante, o al menos intenta ser lo más riguroso posible, pero deja muchas cosas para el último, lo que usualmente resulta en más trabajo.",
+        "Le gustaría ser mejor creando cosas propias, algo de lo que esté orgulloso.",
+        "Fun fact: Su banda favorita es Radiohead.",
+      ],
     },
     {
       nombre: "Daniela",
@@ -162,6 +187,19 @@ const TEMPORADAS = {
       bio: [
         "Es un cachito de todo lo que ama, de las personas que han formado parte de su vida y de todos los sueños que todavía está construyendo. Una mezcla de ingeniería, arte, nostalgia y curiosidad.",
         "Fun fact: Es una enciclopedia andante.",
+      ],
+    },
+    {
+      nombre: "Leslie Yoselin Sánchez Flores",
+      carrera: "Ingeniería en Sistemas Computacionales",
+      origen: "Puebla",
+      foto: "img/integrante-leslie.webp",
+      resumen:
+        "Leslie es una estudiante de Ingeniería en Sistemas Computacionales, es poblana y tiene 20 años. Ama a los animales, trata de ver al mundo de forma positiva y procura tener su mente despejada.",
+      bio: [
+        "Es una persona sumamente sensible y ama con todo su corazón a sus personitas especiales.",
+        "Su animal espiritual es el pato 🦆 y, por ende, su alter ego es Pato.",
+        "Fun fact: Tiene una cuata (gemela).",
       ],
     },
   ],
