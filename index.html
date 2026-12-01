@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Cámara 3 · Cine independiente · Puebla</title>
+    <meta name="description" content="Colectivo de cine independiente en Puebla, México. Conoce nuestros cortometrajes, al equipo y escríbenos.">
+    <meta name="theme-color" content="#000000">
+
+    <!-- ===== Vista previa al compartir ===== -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Cámara 3">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:title" content="Cámara 3 · Cine independiente · Puebla">
+    <meta property="og:description" content="Colectivo de cine independiente en Puebla, México. Conoce nuestros cortometrajes, al equipo y escríbenos.">
+    <meta property="og:url" content="https://203195.github.io/camara3/">
+    <meta property="og:image" content="https://203195.github.io/camara3/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logo de Cámara 3 junto a un proyector antiguo, una claqueta y una tira de película">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cámara 3 · Cine independiente · Puebla">
+    <meta name="twitter:description" content="Colectivo de cine independiente en Puebla, México. Conoce nuestros cortometrajes, al equipo y escríbenos.">
+    <meta name="twitter:image" content="https://203195.github.io/camara3/og-image.png">
+    <link rel="icon" href="img/favicon.png">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+    <script src="js/preferencias.js"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+  </head>
+
+  <body>
+    <!-- ===== Intro de claqueta ===== -->
+    <div id="intro" aria-hidden="true" title="Saltar intro">
+      <span class="cl-flash"></span>
+      <div class="cl-wrap">
+        <div class="cl">
+          <img class="cl-b" src="img/claqueta-tabla.webp" alt="">
+          <img class="cl-a" src="img/claqueta-brazo.webp" alt="">
+          <span class="cl-fx"><i></i><i></i><i></i><i></i></span>
+        </div>
+        <p class="cl-cap">Escena 1 · Toma 1</p>
+      </div>
+    </div>
+
+    <!-- ===== Encabezado ===== -->
+    <header class="top">
+      <a class="brand" href="#inicio"><img src="img/logo.png" alt="Cámara 3 — inicio"></a>
+      <nav class="nav" aria-label="Principal">
+        <span class="ind" aria-hidden="true"></span>
+        <a href="#inicio" data-p="inicio">Inicio</a>
+        <a href="#cortometrajes" data-p="cortometrajes">Cortometrajes</a>
+        <a href="#colectivo" data-p="colectivo">El Colectivo</a>
+        <a href="#contacto" data-p="contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===== Página: Inicio ===== -->
+      <section id="p-inicio" class="page">
+        <div class="hero">
+          <h1 class="sr">Cámara 3</h1>
+          <img src="img/inicio.webp" alt="Cámara 3: proyector antiguo, claqueta y tira de película">
+          <div class="hbtns">
+            <a class="hbtn" href="#cortometrajes">Cortometrajes</a>
+            <a class="hbtn" href="#colectivo">Conoce al colectivo</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== Página: Cortometrajes ===== -->
+      <section id="p-cortometrajes" class="page">
+        <div class="wrap">
+          <div id="list">
+            <div class="bar" id="genres"></div>
+            <div class="grid" id="grid"></div>
+          </div>
+          <div id="det" hidden></div>
+        </div>
+      </section>
+
+      <!-- ===== Página: El Colectivo ===== -->
+      <section id="p-colectivo" class="page">
+        <div class="wrap">
+          <div class="bar" id="seasons"></div>
+          <div class="members" id="members"></div>
+        </div>
+      </section>
+
+      <!-- ===== Página: Contacto ===== -->
+      <section id="p-contacto" class="page">
+        <div class="contact">
+          <div>
+            <form class="card-f" id="formulario" novalidate>
+              <h2>Contáctanos</h2>
+
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" autocomplete="name" required aria-describedby="error-nombre">
+              <p class="error-campo" id="error-nombre" aria-live="polite"></p>
+
+              <label for="presupuesto">Presupuesto <span class="opcional">(opcional)</span></label>
+              <input id="presupuesto" name="presupuesto" inputmode="decimal" aria-describedby="error-presupuesto">
+              <p class="error-campo" id="error-presupuesto" aria-live="polite"></p>
+
+              <label for="correo">Correo Electrónico</label>
+              <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="error-correo">
+              <p class="error-campo" id="error-correo" aria-live="polite"></p>
+
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" required aria-describedby="error-mensaje"></textarea>
+              <p class="error-campo" id="error-mensaje" aria-live="polite"></p>
+
+              <button class="send" type="submit">Enviar</button>
+            </form>
+
+            <div class="soc">
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok">
+                <img class="tk-d" src="img/tiktok.png" alt="">
+                <img class="tk-l" src="img/tiktok-claro.png" alt="">
+              </a>
+              <a href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="img/whatsapp.png" alt=""></a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/instagram.png" alt=""></a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><img src="img/facebook.png" alt=""></a>
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><img src="img/youtube.png" alt=""></a>
+            </div>
+          </div>
+          <img class="phone" src="img/telefono.webp" alt="Teléfono antiguo en estilo de medios tonos">
+        </div>
+      </section>
+
+      <!-- ===== Página: Error 404 ===== -->
+      <section id="p-error" class="page" aria-labelledby="err-t">
+        <div class="err">
+          <div class="err-art" aria-hidden="true">
+            <div class="err-cl">
+              <img class="e-b" src="img/claqueta-tabla.webp" alt="">
+              <img class="e-a" src="img/claqueta-brazo.webp" alt="">
+            </div>
+            <p class="err-cap">Escena 404 · Toma 1</p>
+          </div>
+          <div class="err-txt">
+            <p class="err-code">Error 404 · Esta escena no existe</p>
+            <h1 id="err-t">¡CORTE!</h1>
+            <p class="err-msg">La página que buscas se quedó en la sala de edición.</p>
+            <div class="err-btns">
+              <a class="hbtn" href="#inicio">Volver al inicio</a>
+              <a class="hbtn" href="#cortometrajes">Ver cortometrajes</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>CINE INDEPENDIENTE · PUEBLA, MX</footer>
+
+    <!-- ===== Menú de accesibilidad ===== -->
+    <div id="a11y">
+      <button id="a11y-btn" type="button" aria-expanded="false" aria-controls="a11y-panel" aria-label="Opciones de accesibilidad">
+        <img src="img/icono-accesibilidad.png" alt="">
+      </button>
+      <div id="a11y-panel" role="group" aria-labelledby="a11y-title">
+        <div class="a-in">
+          <h2 id="a11y-title">Accesibilidad</h2>
+
+          <div class="row">
+            <span class="lbl" id="a-ts">Tamaño del texto</span>
+            <div class="a-step">
+              <button type="button" data-texto="-1" aria-label="Reducir tamaño del texto">A−</button>
+              <output id="ts-val" aria-live="polite" for="a-ts">100%</output>
+              <button type="button" data-texto="1" aria-label="Aumentar tamaño del texto">A+</button>
+            </div>
+          </div>
+
+          <fieldset class="row">
+            <legend>Animaciones</legend>
+            <div class="a-seg">
+              <label><input type="radio" name="movimiento" value="normales"><span>Normales</span></label>
+              <label><input type="radio" name="movimiento" value="reducidas"><span>Reducidas</span></label>
+              <label><input type="radio" name="movimiento" value="ninguna"><span>Ninguna</span></label>
+            </div>
+          </fieldset>
+
+          <div class="row">
+            <span class="lbl" id="a-hc">Alto contraste</span>
+            <button type="button" class="sw" role="switch" aria-checked="false" aria-labelledby="a-hc" data-opcion="contraste"><i></i></button>
+          </div>
+
+          <div class="row">
+            <span class="lbl" id="a-lt">Modo claro</span>
+            <button type="button" class="sw" role="switch" aria-checked="false" aria-labelledby="a-lt" data-opcion="claro"><i></i></button>
+          </div>
+
+          <div class="row">
+            <span class="lbl" id="a-voz-lbl">Lectura en voz alta</span>
+            <div class="a-step">
+              <button type="button" id="a-voz" aria-pressed="false" aria-describedby="a-voz-lbl">▶ Leer página</button>
+            </div>
+          </div>
+
+          <button type="button" class="a-reset" id="a-reset">Restablecer</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Menú de idioma ===== -->
+    <div id="lang" translate="no">
+      <button id="lang-btn" type="button" aria-expanded="false" aria-controls="lang-panel" aria-label="Cambiar idioma" title="Cambiar idioma">
+        <img src="img/icono-idioma.webp" alt="">
+      </button>
+      <div id="lang-panel" role="group" aria-labelledby="lang-title">
+        <div class="a-in">
+          <h2 id="lang-title">Idioma</h2>
+          <div class="l-list">
+            <button type="button" class="l-opt" data-lang="es" lang="es" aria-pressed="false">
+              <img class="flag" src="img/bandera-es.svg" alt=""><span>Español</span><i aria-hidden="true">✓</i>
+            </button>
+            <button type="button" class="l-opt" data-lang="en" lang="en" aria-pressed="false">
+              <img class="flag" src="img/bandera-en.svg" alt=""><span>English</span><i aria-hidden="true">✓</i>
+            </button>
+            <button type="button" class="l-opt" data-lang="de" lang="de" aria-pressed="false">
+              <img class="flag" src="img/bandera-de.svg" alt=""><span>Deutsch</span><i aria-hidden="true">✓</i>
+            </button>
+            <button type="button" class="l-opt" data-lang="fr" lang="fr" aria-pressed="false">
+              <img class="flag" src="img/bandera-fr.svg" alt=""><span>Français</span><i aria-hidden="true">✓</i>
+            </button>
+            <button type="button" class="l-opt" data-lang="zh" lang="zh-Hans" aria-pressed="false">
+              <img class="flag" src="img/bandera-zh.svg" alt=""><span>中文</span><i aria-hidden="true">✓</i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/datos.js"></script>
+    <script src="js/traducciones.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/accesibilidad.js"></script>
+    <script src="js/idioma.js"></script>
+    <script src="js/intro.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
